@@ -31,7 +31,7 @@ body {
 }
 
 .greenbutton {
-    color: #4ADF86;
+    color: rgb(128, 128, 0);
     text-decoration: none;
 }
 
@@ -41,7 +41,7 @@ body {
 }
 
 #generate-button {
-    background-color: #10B981;
+    background-color: rgb(128, 128, 0);
     padding: 8px 16px;
     border-radius: 6px;
     font-family: "Karla", sans-serif;
@@ -64,7 +64,7 @@ body {
     padding: 0px 20px;
     font-size: 20px;
 
-    color: #55F991;
+    color: rgb(128, 128, 0);
     flex: 1;
     box-sizing: border-box;
     height: 50px;
