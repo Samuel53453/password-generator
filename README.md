@@ -62,4 +62,4 @@ If I revisit this project, I could improve it by:
 
 ---
 
-This project helped strengthen my understanding of **JavaScript fundamentals, randomness, and building interactive web applications**.
+This project helped strengthen my understanding of **JavaScript fundamentals, randomness, and building interactive web applications**. It increases my understnading of Javascripts as a whole.
